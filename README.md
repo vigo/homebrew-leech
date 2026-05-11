@@ -1,3 +1,6 @@
+[![brew test-bot](https://github.com/vigo/homebrew-leech/actions/workflows/tests.yml/badge.svg)](https://github.com/vigo/homebrew-leech/actions/workflows/tests.yml)
+[![brew pr-pull](https://github.com/vigo/homebrew-leech/actions/workflows/publish.yml/badge.svg)](https://github.com/vigo/homebrew-leech/actions/workflows/publish.yml)
+
 # homebrew-leech
 
 Homebrew tap for [leech](https://github.com/vigo/leech) — a CLI download manager written in Go.
